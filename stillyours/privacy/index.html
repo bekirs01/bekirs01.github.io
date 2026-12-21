@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy · StillYours</title>
+  <meta name="description" content="Privacy Policy for the StillYours mobile application." />
+  <style>
+    :root {
+      --bg: #f6f0e6;
+      --bg-tint: #efe6d8;
+      --surface: #fffbf5;
+      --ink: #3a322b;
+      --ink-soft: #74685c;
+      --ink-faint: #b0a49a;
+      --accent: #e8c27a;
+      --outline: #e0d3c4;
+      --link: #8a5a3c;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 600px at 10% -10%, #fff8ef 0%, transparent 55%),
+        radial-gradient(900px 500px at 100% 0%, #f7e6be 0%, transparent 45%),
+        linear-gradient(180deg, var(--bg) 0%, var(--bg-tint) 100%);
+      line-height: 1.55;
+      font-size: 17px;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 22px 72px;
+    }
+    header {
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--outline);
+    }
+    .brand {
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      margin: 0 0 10px;
+    }
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.35rem);
+      font-weight: 600;
+      margin: 0 0 10px;
+      line-height: 1.15;
+    }
+    .meta {
+      color: var(--ink-soft);
+      font-size: 0.95rem;
+      margin: 0;
+    }
+    nav.toc {
+      background: color-mix(in srgb, var(--surface) 92%, white);
+      border: 1px solid var(--outline);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin: 0 0 28px;
+    }
+    nav.toc p {
+      margin: 0 0 8px;
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-faint);
+    }
+    nav.toc ol {
+      margin: 0;
+      padding-left: 1.2rem;
+      columns: 1;
+    }
+    @media (min-width: 640px) {
+      nav.toc ol { columns: 2; }
+    }
+    nav.toc a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    nav.toc a:hover { text-decoration: underline; }
+    h2 {
+      font-size: 1.25rem;
+      margin: 2rem 0 0.65rem;
+      font-weight: 600;
+      scroll-margin-top: 16px;
+    }
+    h3 {
+      font-size: 1.05rem;
+      margin: 1.25rem 0 0.45rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    p, li { color: var(--ink); }
+    p { margin: 0 0 0.85rem; }
+    ul, ol { margin: 0 0 1rem; padding-left: 1.25rem; }
+    li { margin: 0.28rem 0; }
+    a { color: var(--link); }
+    .card {
+      background: color-mix(in srgb, var(--surface) 94%, white);
+      border: 1px solid var(--outline);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin: 0 0 1rem;
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--outline);
+      color: var(--ink-soft);
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="brand">StillYours</p>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: August 12, 2026 · Last updated: September 4, 2026</p>
+    </header>
+
+    <nav class="toc" aria-label="Contents">
+      <p>Contents</p>
+      <ol>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#collect">Information We Collect</a></li>
+        <li><a href="#account">Account Information</a></li>
+        <li><a href="#content">User Content</a></li>
+        <li><a href="#partner">Partner and Relationship Data</a></li>
+        <li><a href="#location">Location Data</a></li>
+        <li><a href="#ads">Advertising and Rewarded Ads</a></li>
+        <li><a href="#purchases">In-App Purchases</a></li>
+        <li><a href="#notifications">Notifications</a></li>
+        <li><a href="#safety">Safety Reports and Blocks</a></li>
+        <li><a href="#use">How We Use Information</a></li>
+        <li><a href="#third-parties">Third-Party Services</a></li>
+        <li><a href="#sharing">Data Sharing</a></li>
+        <li><a href="#retention">Data Retention</a></li>
+        <li><a href="#deletion">Account and Data Deletion</a></li>
+        <li><a href="#security">Security</a></li>
+        <li><a href="#international">International Data Processing</a></li>
+        <li><a href="#choices">User Choices and Consent</a></li>
+        <li><a href="#children">Children / Age Requirements</a></li>
+        <li><a href="#changes">Changes to This Policy</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </nav>
+
+    <section id="overview">
+      <h2>Overview</h2>
+      <p>
+        StillYours (“we”, “us”, or “the app”) is a private mobile application for two partners
+        who share a digital nest. This Privacy Policy explains what information the current
+        production app collects, how it is used, which third parties help operate the service,
+        and the choices available to you.
+      </p>
+      <p>
+        This policy describes the app as implemented today. It does not invent features that
+        are not present in the product.
+      </p>
+    </section>
+
+    <section id="collect">
+      <h2>Information We Collect</h2>
+      <p>Depending on how you use StillYours, we may process the categories below.</p>
+    </section>
+
+    <section id="account">
+      <h2>Account Information</h2>
+      <p>When you create or sign in to an account, we may process:</p>
+      <ul>
+        <li>Authentication identifiers from Sign in with Apple, Google Sign-In, and/or Supabase Auth</li>
+        <li>Email address associated with your sign-in method (when provided by the provider)</li>
+        <li>Display name and optional first/last name you enter in your profile</li>
+        <li>Profile avatar image you choose or upload</li>
+        <li>Language, timezone, and in-app notification preference settings</li>
+        <li>Account status and basic account timestamps</li>
+      </ul>
+      <p>
+        Guest / anonymous sign-in may be available in some builds. Linking Apple or Google later
+        associates that identity with your nest account.
+      </p>
+    </section>
+
+    <section id="content">
+      <h2>User Content</h2>
+      <p>Content you and your partner create in the shared nest may include:</p>
+      <ul>
+        <li>Private chat messages between paired partners</li>
+        <li>Memories vault photos and videos</li>
+        <li>Calendar events and related media</li>
+        <li>Bond moments, drawings/canvas content, and related media</li>
+        <li>Bucket-list items and related media</li>
+        <li>Care / companion state such as companion name, needs, rest sessions, progression, and inventory</li>
+        <li>Virtual economy balances and transactions (Nest Pebbles and Heartlights)</li>
+        <li>Room decoration and store ownership state</li>
+      </ul>
+      <p>
+        Uploaded media is stored in private Supabase Storage buckets associated with your nest.
+        Shared nest content is available to your paired partner according to the app’s access rules.
+      </p>
+    </section>
+
+    <section id="partner">
+      <h2>Partner and Relationship Data</h2>
+      <p>To operate pairing and shared features, we process:</p>
+      <ul>
+        <li>Couple / nest membership and invitation or invite-code state</li>
+        <li>Optional relationship start date and “nest since” style presentation dates</li>
+        <li>Partner sharing preferences (for example location, battery/presence, photos, and certain notifications)</li>
+        <li>Partner hub activity needed to keep the shared nest in sync</li>
+      </ul>
+      <p>
+        Partner data is intended for the two members of a nest. It is not a public social feed.
+      </p>
+    </section>
+
+    <section id="location">
+      <h2>Location Data</h2>
+      <p>
+        If you enable partner location features, the app may collect precise or approximate
+        location points, accuracy, related sensor fields (such as altitude or speed when provided
+        by the device), capture time, sharing mode, and device/session identifiers used for
+        live and route history sharing. Battery and presence status may also be shared with your
+        partner when those options are enabled.
+      </p>
+      <p>
+        Background location may run when you grant the corresponding operating-system permission
+        and keep sharing turned on. You can pause or disable sharing in the app’s privacy / partner
+        controls and in system settings.
+      </p>
+      <p>
+        Maps in the app may load map tiles from map providers (including Carto/OpenStreetMap-style
+        tile services). Google Maps SDK support may also be present when configured for a build.
+        Map providers process technical requests needed to render the map.
+      </p>
+    </section>
+
+    <section id="ads">
+      <h2>Advertising and Rewarded Ads</h2>
+      <p>
+        StillYours uses Google Mobile Ads (AdMob) for optional rewarded ads, including Care Boost
+        and Watch &amp; Earn. Rewarded ads are voluntary and are not required to use core nest
+        features.
+      </p>
+      <p>
+        Advertising providers may process device and advertising information—such as advertising
+        identifiers, IP address, device/app signals, and approximate location derived by the ad
+        network—according to your consent choices and applicable law. Where required, the app uses
+        Google’s User Messaging Platform (UMP) consent flow before ad requests.
+      </p>
+      <p>
+        On supported devices, you can open <strong>Ad privacy choices</strong> from the app’s
+        Settings when Google’s privacy options form is available for your region/configuration.
+        Your device may also present tracking-permission prompts when the AdMob privacy message
+        configuration requires them.
+      </p>
+      <p>
+        Watch &amp; Earn Nest Pebble rewards are confirmed through AdMob server-side verification
+        to the app backend. That verification uses opaque claim identifiers and does not send
+        private messages, photos, partner identity, or relationship content into ad custom data.
+      </p>
+    </section>
+
+    <section id="purchases">
+      <h2>In-App Purchases</h2>
+      <p>
+        Optional purchases (such as Heartlights packs) are processed by the app marketplace
+        through which you obtained the app. That marketplace provider handles payment credentials. StillYours receives purchase
+        tokens / signed transaction payloads needed to verify entitlements and credit virtual
+        items to your account. We store purchase verification and ledger records as needed to
+        prevent double-crediting, support restore flows, and meet accounting or fraud-prevention
+        needs. We do not receive your full card number.
+      </p>
+    </section>
+
+    <section id="notifications">
+      <h2>Notifications</h2>
+      <p>
+        If you allow notifications, we store device push tokens and related device metadata
+        (platform, app install identifier, app version, locale) so we can deliver push messages
+        through Firebase Cloud Messaging and/or Apple Push Notification service. In-app
+        notification preferences can limit certain notification categories.
+      </p>
+    </section>
+
+    <section id="safety">
+      <h2>Safety Reports and Blocks</h2>
+      <p>
+        Because StillYours is a private paired product, we do not route partner messages through
+        a third-party AI moderation service. You can report abusive or illegal partner conduct
+        and block/disconnect from inside the app. Reports include category, optional details,
+        reporter and reported user identifiers, and nest context needed for support review.
+        Block records prevent the blocked pair from re-inviting each other through the nest
+        invitation flow.
+      </p>
+    </section>
+
+    <section id="use">
+      <h2>How We Use Information</h2>
+      <p>We use the information described above to:</p>
+      <ul>
+        <li>Create and authenticate accounts</li>
+        <li>Operate the shared nest between paired partners</li>
+        <li>Provide Care, Store, chat, memories, calendar, drawings, and related features</li>
+        <li>Sync nest state across devices</li>
+        <li>Send the notifications you allow</li>
+        <li>Show optional rewarded ads and honor advertising consent choices</li>
+        <li>Verify in-app purchases and maintain related ledgers</li>
+        <li>Protect security, prevent abuse, review safety reports, and maintain service reliability</li>
+        <li>Respond to support or account requests you initiate</li>
+        <li>Comply with legal obligations where applicable</li>
+      </ul>
+      <p>
+        We do not sell your personal information. We do not use private messages, vault media,
+        partner photos, or relationship content for advertising targeting.
+      </p>
+    </section>
+
+    <section id="third-parties">
+      <h2>Third-Party Services</h2>
+      <p>
+        The app relies on infrastructure and platform providers. Those providers process data
+        as needed to deliver their services under their own terms and privacy notices:
+      </p>
+      <div class="card">
+        <ul>
+          <li>
+            <strong>Supabase</strong> (authentication, database, storage, edge functions, realtime) —
+            <a href="https://supabase.com/privacy" rel="noopener noreferrer">supabase.com/privacy</a>
+          </li>
+          <li>
+            <strong>Sign in with Apple</strong> —
+            <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">apple.com/legal/privacy</a>
+          </li>
+          <li>
+            <strong>Google Sign-In</strong> —
+            <a href="https://policies.google.com/privacy" rel="noopener noreferrer">policies.google.com/privacy</a>
+          </li>
+          <li>
+            <strong>Google Mobile Ads / AdMob</strong> and Google’s User Messaging Platform (UMP) —
+            <a href="https://policies.google.com/privacy" rel="noopener noreferrer">policies.google.com/privacy</a>
+            ·
+            <a href="https://support.google.com/admob/answer/6128543" rel="noopener noreferrer">AdMob &amp; privacy</a>
+          </li>
+          <li>
+            <strong>Your marketplace provider</strong> (distribution and in-app purchase processing) —
+            see the privacy notice for the store account you used to get the app
+          </li>
+          <li>
+            <strong>Firebase Cloud Messaging</strong> (push delivery) —
+            <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">firebase.google.com/support/privacy</a>
+          </li>
+          <li>
+            <strong>Apple Push Notification service</strong> —
+            <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple Privacy Policy</a>
+          </li>
+          <li>
+            <strong>Map tile / Maps providers</strong> (Carto basemaps / OpenStreetMap-style tiles;
+            Google Maps SDK when configured for a build) —
+            see the provider privacy information linked by Google Maps and the relevant tile host
+          </li>
+        </ul>
+      </div>
+      <p>
+        The current production app does not include a separate analytics or crash-reporting SDK
+        such as Firebase Analytics, Crashlytics, or Sentry.
+      </p>
+    </section>
+
+    <section id="sharing">
+      <h2>Data Sharing</h2>
+      <p>We share information only as needed to operate the product:</p>
+      <ul>
+        <li><strong>With your paired partner</strong>, for shared nest features you use together</li>
+        <li><strong>With service providers</strong> listed above that host or deliver the app’s infrastructure, ads, maps, and notifications</li>
+        <li><strong>With platform operators</strong> (Apple, Google) as required for sign-in, marketplace distribution, push, and advertising consent tooling</li>
+        <li><strong>For legal reasons</strong>, if we are required to respond to a valid legal process or to protect the rights, safety, and integrity of users or the service</li>
+      </ul>
+      <p>We do not sell personal information to data brokers.</p>
+    </section>
+
+    <section id="retention">
+      <h2>Data Retention</h2>
+      <p>
+        We retain account, nest, and content data while your account remains active and as needed
+        to provide the shared nest to an active partner. After account deletion is initiated,
+        personal access is revoked and certain profile fields are tombstoned, while shared nest
+        history may remain available to a remaining partner so their experience is not destroyed.
+        Backups and logs may persist for a limited period according to our infrastructure
+        providers’ backup cycles. We do not promise immediate physical erasure of every backup
+        copy worldwide at the moment of deletion.
+      </p>
+    </section>
+
+    <section id="deletion">
+      <h2>Account and Data Deletion</h2>
+      <p>You can start account deletion inside the app:</p>
+      <ol>
+        <li>Open <strong>Profile</strong></li>
+        <li>Choose <strong>Delete account</strong> (also reachable from About / related account screens)</li>
+        <li>Confirm by typing <strong>DELETE</strong> when prompted</li>
+      </ol>
+      <p>
+        If you no longer have the app, use the public deletion page:
+        <a href="https://zsqymapyvbixurbrzjvq.supabase.co/functions/v1/delete-account">https://zsqymapyvbixurbrzjvq.supabase.co/functions/v1/delete-account</a>.
+        That page requires email verification (one-time code) plus typing DELETE. Knowing an email
+        alone cannot delete another person’s account.
+      </p>
+      <p>When deletion runs, the current server flow:</p>
+      <ul>
+        <li>Removes you from the active couple membership and turns off partner sharing preferences where applicable</li>
+        <li>Cancels pending invitations related to your account</li>
+        <li>Deletes notification inbox/outbox items tied to the deletion preparation</li>
+        <li>Clears personal push tokens where applicable</li>
+        <li>Clears personal avatar files from your user-media avatar folder when possible</li>
+        <li>Replaces your profile with a tombstone (for example display name becomes “Former partner”, avatar cleared, account marked deleted) so a remaining partner’s shared history references remain intact</li>
+        <li>Revokes sign-in by banning the auth user and signing out sessions (this is not an immediate hard wipe of every historical shared nest row)</li>
+      </ul>
+      <p>
+        Shared couple content (such as chat history, vault items, care state, or balances belonging
+        to the nest) may remain for the remaining partner. Purchase verification records may be
+        retained as needed for fraud prevention and platform obligations. Backups and logs may
+        persist for a limited period; we do not claim instantaneous physical erasure of every
+        backup copy. If you need help, email
+        <a href="mailto:bekirsucikaran00@gmail.com">bekirsucikaran00@gmail.com</a>
+        or open the
+        <a href="https://zsqymapyvbixurbrzjvq.supabase.co/functions/v1/support">Support page</a>.
+      </p>
+    </section>
+
+    <section id="security">
+      <h2>Security</h2>
+      <p>
+        We use industry-standard protections appropriate to a mobile backend, including encrypted
+        transport (HTTPS), authenticated API access, and database/storage access controls
+        (including row-level security on Supabase). No method of transmission or storage is
+        completely secure, and we cannot guarantee absolute security.
+      </p>
+    </section>
+
+    <section id="international">
+      <h2>International Data Processing</h2>
+      <p>
+        StillYours is operated using cloud infrastructure (including Supabase and Google/Apple
+        platform services) that may process data in the United States and other countries.
+        If you use the app from another region, your information may be transferred to and
+        processed in countries that may have different data-protection laws than your own.
+      </p>
+    </section>
+
+    <section id="choices">
+      <h2>User Choices and Consent</h2>
+      <ul>
+        <li>You can edit profile information in the app</li>
+        <li>You can manage partner sharing and location permissions in the app and in system settings</li>
+        <li>You can control notification categories in Settings and disable system notifications</li>
+        <li>You can use Ad privacy choices / UMP options where available</li>
+        <li>You can decline rewarded ads; they remain optional</li>
+        <li>You can report or block a partner and disconnect the nest</li>
+        <li>You can delete your account as described above</li>
+        <li>You can review the
+          <a href="https://zsqymapyvbixurbrzjvq.supabase.co/functions/v1/terms">Terms of Use</a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="children">
+      <h2>Children / Age Requirements</h2>
+      <p>
+        StillYours is designed for adults using a private partner nest. It is not directed to
+        children under 13, and we do not knowingly collect personal information from children
+        under 13. If you believe a child has provided personal information, contact us so we can
+        take appropriate steps. You must also meet any minimum age required by Apple, Google,
+        and the laws that apply where you use the app.
+      </p>
+    </section>
+
+    <section id="changes">
+      <h2>Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy as the product or legal requirements change. The
+        “Last updated” date at the top will change when we publish revisions. Continued use of
+        the app after an update means you are informed of the revised policy as presented at this
+        URL.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        For privacy questions or requests, use the <strong>Help</strong> section inside the
+        StillYours app, or email
+        <a href="mailto:bekirsucikaran00@gmail.com">bekirsucikaran00@gmail.com</a>.
+        You can also open the public
+        <a href="https://zsqymapyvbixurbrzjvq.supabase.co/functions/v1/support">Support page</a>.
+      </p>
+      <p>
+        App name: <strong>StillYours</strong><br />
+        Privacy Policy URL:
+        <a href="https://zsqymapyvbixurbrzjvq.supabase.co/functions/v1/privacy">https://zsqymapyvbixurbrzjvq.supabase.co/functions/v1/privacy</a>
+      </p>
+    </section>
+
+    <footer>
+      <p>© StillYours. This page describes the production mobile app’s current privacy practices.</p>
+    </footer>
+  </main>
+</body>
+</html>
