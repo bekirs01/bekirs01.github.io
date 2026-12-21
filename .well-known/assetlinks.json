@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.bekirsucikaran.our_child",
+      "sha256_cert_fingerprints": [
+        "DD:C3:98:3A:F3:7D:C2:59:99:2D:3F:A2:3F:3B:B4:D7:C3:A3:85:60:00:BC:A8:F6:6C:F2:65:21:1E:2F:68:FF",
+        "10:05:EE:60:14:2A:76:A6:94:4F:38:13:15:06:2D:F0:B8:17:3D:9A:4B:43:02:84:6F:0B:FB:61:C7:51:2B:29"
+      ]
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["4568RD3LS8.com.bekirsucikaran.ourChild"],
+        "components": [
+          { "/": "/stillyours/invite", "#": "?*" },
+          { "/": "/stillyours/invite/*", "#": "?*" }
+        ]
+      }
+    ]
+  }
+}
