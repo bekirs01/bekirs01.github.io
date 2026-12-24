@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; connect-src https://zsqymapyvbixurbrzjvq.supabase.co; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Delete your StillYours account and data">
+  <title>Delete your account · StillYours</title>
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../legal.css">
+</head>
+<body>
+  <nav class="top" aria-label="Pages"><a class="home" href="https://bekirs01.github.io/stillyours-landing/"><img src="../icon.png" alt="" width="32" height="32">StillYours</a><span><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../support/">Support</a><a href="../delete-account/" aria-current="page">Delete account</a></span></nav>
+  <main class="wrap">
+    <header>
+      <p class="brand">StillYours</p>
+      <h1>Account deletion</h1>
+      <p class="meta">Secure request page for the StillYours mobile app</p>
+    </header>
+
+    <section class="card">
+      <p>
+        StillYours is a private nest for two partners. You can delete your account from
+        <strong>Profile → Account → Delete account</strong> inside the app, or use this page if you no
+        longer have the app installed.
+      </p>
+      <p>
+        Knowing an email address alone is <strong>not</strong> enough to delete someone else’s
+        account. This page sends a one-time code to the mailbox you control. After you verify
+        that code, you must type <strong>DELETE</strong> to confirm.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>What is deleted</h2>
+      <ul>
+        <li>Your sign-in is closed, all sessions end, your profile photo is removed, and your partner sees “Former partner” instead of your display name</li>
+        <li>If you use the same login in another of our apps, that login is closed too</li>
+        <li>Your notification inbox is deleted, open invitations are cancelled, and all sharing with your partner is switched off</li>
+        <li>A closed record can stay in our database: the first and last name you entered, the name, email address and picture link that Apple or Google gave us at sign-in, and the notification token of your phone. Write to us at the address below and we will remove it</li>
+        <li>What you added to the shared nest, such as messages, photos, drawings, events and wishes, stays with your partner. If you want it removed too, delete it in the app first, or write to bekirsucikaran000@gmail.com and we will remove it</li>
+        <li>Stored location points are deleted automatically, after 30 days at the latest</li>
+        <li>The shared room, companion and balances stay with your partner</li>
+      </ul>
+      <h2>What stays</h2>
+      <ul>
+        <li>The shared nest becomes your partner’s own: room, companion, balances and what your partner added</li>
+        <li>The current shared drawing and the photos on it</li>
+        <li>Purchase records, as long as the law requires, and safety reports. They hold an internal number, but no name or email</li>
+        <li>Copies in backups, until those backups expire</li>
+      </ul>
+      <p class="warn">Heartlights you bought and have not used are lost to you, also if you come back later. In a shared nest they stay with your partner. If you come back, you start with a new, empty nest.</p>
+      <p>This cannot be undone.</p>
+    </section>
+
+    <section class="card" id="form-card">
+      <h2>Request deletion</h2>
+      <p class="warn">If you pay for Premium, cancel the subscription in the App Store or Google Play first. Deleting your account does not stop the payments.</p>
+      <noscript><p class="msg err">This form needs JavaScript. You can also email us to ask for deletion.</p></noscript>
+      <div id="step-email">
+        <label for="email">Account email</label>
+        <input id="email" type="email" autocomplete="email" placeholder="you@example.com" />
+        <button id="btn-otp" type="button">Send verification code</button>
+      </div>
+      <div id="step-verify" class="hidden">
+        <p>We sent a one-time code if that email has a StillYours account. Enter the code and type DELETE to confirm.</p>
+        <label for="otp">Verification code</label>
+        <input id="otp" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="123456" />
+        <label for="confirm">Type DELETE to confirm</label>
+        <input id="confirm" type="text" autocomplete="off" placeholder="DELETE" />
+        <button id="btn-delete" type="button">Verify and delete my account</button>
+        <button id="btn-restart" class="secondary" type="button">Use a different email</button>
+      </div>
+      <p id="status" class="msg" role="status"></p>
+    </section>
+
+    <section class="card">
+      <p>
+        Guest accounts have no email address. Delete them inside the app, or email us. Need help?
+        Email <a href="mailto:bekirsucikaran000@gmail.com">bekirsucikaran000@gmail.com</a>
+        or open the
+        <a href="../support/">Support page</a>.
+      </p>
+      <p>
+        <a href="../privacy/">Privacy Policy</a>
+        ·
+        <a href="../terms/">Terms of Use</a>
+      </p>
+    </section>
+
+    <footer>
+      <p>© StillYours. This page is the public account-deletion resource for store listings.</p>
+    </footer>
+  </main>
+  <script src="../delete-account.js"></script>
+</body>
+</html>
