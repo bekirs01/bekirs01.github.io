@@ -27,6 +27,7 @@
         <li><a href="#account">Account Information</a></li>
         <li><a href="#content">User Content</a></li>
         <li><a href="#partner">Partner and Relationship Data</a></li>
+        <li><a href="#gentle-days">Period calendar</a></li>
         <li><a href="#location">Location Data</a></li>
         <li><a href="#purchases">Purchases and Subscriptions</a></li>
         <li><a href="#ads">Advertising and Rewarded Ads</a></li>
@@ -121,6 +122,28 @@
       </ul>
       <p>
         Partner data is intended for the two members of a nest. It is not a public social feed.
+      </p>
+    </section>
+
+    <section id="gentle-days">
+      <h2>Period calendar</h2>
+      <p>
+        The period calendar is optional and off until you switch it on. If you agree, we store what you enter:
+        the days of your period, usual lengths, an estimate of the next days, mood, feelings, a private
+        note, and wishes you send. This is health data. We use it only to show you your calendar and,
+        if you choose, to help your partner care for you.
+      </p>
+      <ul>
+        <li>Your partner sees nothing until you agree separately to share. Then they see your current period days and the wishes you send, plus the estimate and your mood and feelings only if you turn each of them on</li>
+        <li>Your notes and your past calendar are never shared</li>
+        <li>You can stop sharing or delete everything at any time in <strong>Period calendar → Sharing and privacy</strong>. Ending the pairing ends sharing at once. Closing your account deletes this data; it is not kept for your partner</li>
+        <li>We never use it for advertising, analytics or offers, never sell it, and do not store it in iCloud or use Apple Health or Health Connect</li>
+        <li>It is kept with our hosting provider (Supabase) and, for days without internet, in a private folder on your phone that is not backed up</li>
+      </ul>
+      <p>
+        The legal basis is your explicit consent. You can take it back at any time by deleting the calendar;
+        that does not affect what happened before. The estimate is not medical advice and must not be used
+        for contraception. StillYours is not a medical device. Please ask a doctor about your health.
       </p>
     </section>
 
@@ -266,7 +289,7 @@
         The current production app does not include a separate analytics or crash-reporting SDK
         such as Firebase Analytics, Crashlytics, or Sentry. We count a few steps inside the app ourselves
         (for example whether the Premium page or the short tour was opened) on our own server, to make the
-        app better. These counts never contain messages, photos or places.
+        app better. These counts never contain messages, photos, places or anything from the period calendar.
       </p>
     </section>
 
@@ -307,6 +330,7 @@
       <ul>
         <li>Your sign-in is closed, all sessions end, your profile photo is removed, and your partner sees “Former partner” instead of your display name</li>
         <li>If you use the same login in another of our apps, that login is closed too</li>
+        <li>Your period calendar is deleted</li>
         <li>Your notification inbox is deleted, open invitations are cancelled, and all sharing with your partner is switched off</li>
         <li>A closed record can stay in our database: the first and last name you entered, the name, email address and picture link that Apple or Google gave us at sign-in, and the notification token of your phone. Write to us at the address below and we will remove it</li>
         <li>What you added to the shared nest, such as messages, photos, drawings, events and wishes, stays with your partner. If you want it removed too, delete it in the app first, or write to us at the address below and we will remove it</li>
